@@ -6,6 +6,8 @@
 <title>America’s DNA: A Constitutional History and the Records Our Families Kept | Barrett Holt</title>
 <meta name="description" content="America’s DNA: A Constitutional History and the Records Our Families Kept, a new history by Barrett Holt.">
 <link rel="canonical" href="https://americasdna.us/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="America’s DNA: A Constitutional History and the Records Our Families Kept">
 <meta property="og:description" content="A new history by Barrett Holt. America’s founding promises, traced through the records of ordinary families.">
 <meta property="og:type" content="book">
@@ -330,6 +332,29 @@
   .mail-line + .mail-line{margin-top:14px;}
   .mail-line .arrow{color:var(--gold-bright);}
 
+  /* ---------- Review request ---------- */
+  .review-ask{
+    margin:34px 0 0;
+    padding:24px 28px;
+    border:2px solid var(--gold-bright);
+    border-radius:6px;
+    background:rgba(199,164,103,0.08);
+    font-family:'Playfair Display', Georgia, serif;
+    font-size:1.3rem;
+    line-height:1.5;
+    color:#F6E3BC;
+  }
+  .review-ask.waiting{opacity:0;}
+  .review-ask.shown{animation:review-rise 1.2s ease-out both, review-glow 2.4s ease-in-out 1.2s infinite;}
+  @keyframes review-rise{
+    from{opacity:0; transform:translateY(26px);}
+    to{opacity:1; transform:none;}
+  }
+  @keyframes review-glow{
+    0%,100%{box-shadow:0 0 0 0 rgba(199,164,103,0);}
+    50%{box-shadow:0 0 34px 6px rgba(199,164,103,0.65);}
+  }
+
   /* ---------- Footer ---------- */
   footer{
     position:relative;
@@ -374,8 +399,8 @@
       <a href="#premise">The Premise</a>
       <a href="#author">The Author</a>
       <a href="#ahead">What&rsquo;s Ahead</a>
-      <a href="#preorder">Pre-Order</a>
-      <a href="#notify">Get Notified</a>
+      <a href="#preorder">Get the Book</a>
+      <a href="https://eepurl.com/tlWDraEfkN" target="_blank" rel="noopener noreferrer">Join the List</a>
     </nav>
   </div>
 </header>
@@ -384,12 +409,12 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <p class="eyebrow">A New History &middot; Forthcoming</p>
+        <p class="eyebrow">A New History &middot; Coming This Week</p>
         <h1 class="title">America&rsquo;s<br>DNA</h1>
         <p class="subtitle">A Constitutional History<br>and the Records Our Families Kept</p>
         <p class="premise-copy">Every nation inherits a genetic code. America&rsquo;s was written not in a laboratory but in a hall in Philadelphia, strand by strand, clause by clause, argument by argument. This is the story of how a premise became a people.</p>
         <p class="byline">By Barrett Holt <span>&bull;</span> Author &amp; Researcher</p>
-        <div class="status-pill"><span class="dot" aria-hidden="true"></span> Pre-Order Coming Soon</div>
+        <div class="status-pill"><span class="dot" aria-hidden="true"></span> Coming This Week to Amazon</div>
       </div>
       <div class="cover-frame">
         <img src="cover-front.jpg" width="1200" height="1800" alt="Book cover for America&rsquo;s DNA: A Constitutional History and the Records Our Families Kept by Barrett Holt, showing a double helix woven from strips of the Constitution and handwritten family records.">
@@ -411,8 +436,8 @@
     </div>
     <div class="wrap">
       <div class="section-body" style="grid-column:2; margin-left:0;">
-        <p>America&rsquo;s DNA traces the ideas that have carried the American premise from the first crossings to the present day: consent, rights, and the ongoing argument over who &ldquo;We the People&rdquo; includes. It is character-driven, evidence-grounded, and written for readers rather than specialists.</p>
-        <p>The book unfolds across four parts, following the premise from its founding-era origins through the long, unfinished work of living up to it. It is finished and on its way to print. Publication details will appear here shortly.</p>
+        <p><em>America&rsquo;s DNA</em> traces the ideas that have carried the American premise from the first crossings to the present day: consent, rights, and the ongoing argument over who &ldquo;We the People&rdquo; includes. It is character-driven, evidence-grounded, and written for readers rather than specialists.</p>
+        <p>The book unfolds across four parts, following the premise from its founding-era origins through the long, unfinished work of living up to it. It is finished and coming this week in paperback and Kindle.</p>
       </div>
     </div>
   </section>
@@ -453,11 +478,11 @@
         <div class="ahead-card">
           <span class="tag">Series</span>
           <h3>Future Volumes</h3>
-          <p>America&rsquo;s DNA is the first in a planned series that not only continues but deepens the premise into lived experience. Each volume takes the American premise further into the record, the argument it demands, and what it ultimately asks of citizens in ordinary life. Updates on what comes next will appear here as the journey develops.</p>
+          <p><em>America&rsquo;s DNA</em> is the first in a planned series that not only continues but deepens the premise into lived experience. Each volume takes the American premise further into the record, the argument it demands, and what it ultimately asks of citizens in ordinary life. Updates on what comes next will appear here as the journey develops.</p>
         </div>
         <div class="ahead-card">
           <span class="tag">Coming Later</span>
-          <h3>Shop</h3>
+          <h3>Readers and Clubs</h3>
           <p>Signed and personalized copies, with bulk orders available for organizations and book clubs. A free reading group guide will be available at publication.</p>
         </div>
       </div>
@@ -473,14 +498,15 @@
 
   <section id="preorder" style="background:var(--navy); color:var(--parchment); border-top:1px solid rgba(231,222,201,0.15);">
     <div class="wrap section-head">
-      <p class="section-label" style="color:var(--gold-bright);">Pre-Order</p>
-      <h2 style="color:var(--parchment);">Reserve your copy.</h2>
+      <p class="section-label" style="color:var(--gold-bright);">Get the Book</p>
+      <h2 style="color:var(--parchment);">Coming this week.</h2>
       <div class="notify-cta">
-        <p style="margin:0 0 20px; color:rgba(241,234,217,0.82);">Pre-order details are coming soon. Sign up below to be notified the moment <em>America&rsquo;s DNA</em> is available.</p>
+        <p style="margin:0 0 20px; color:rgba(241,234,217,0.82);"><em>America&rsquo;s DNA</em> will be on Amazon in paperback and Kindle. Join the list below and you&rsquo;ll hear the moment it&rsquo;s available.</p>
         <!-- PRE-ORDER LIVE: replace the status pill below with retailer links (Amazon, Barnes & Noble, IndieBound, signed copies, etc.) -->
         <div class="status-pill" style="border-color:rgba(199,164,103,0.6); color:var(--parchment);">
-          <span class="dot" aria-hidden="true"></span> Coming Soon
+          <span class="dot" aria-hidden="true"></span> Coming This Week
         </div>
+        <p class="review-ask" id="review-ask">Honest reviews help other readers find this book. If you&rsquo;d like to leave one, Amazon is the place, and every review is read and appreciated.</p>
       </div>
     </div>
   </section>
@@ -490,11 +516,11 @@
       <p class="section-label">Stay Connected</p>
       <h2>Be the first to know.</h2>
       <div class="notify-cta">
-        <p style="margin:0 0 16px;">Sign up to be notified the moment <em>America&rsquo;s DNA</em> moves to pre-order, and to follow along as the book reaches publication.</p>
+        <p style="margin:0 0 16px;">Join the list to hear the moment <em>America&rsquo;s DNA</em> is available, and for news about the book after that.</p>
         <a class="mail-line" href="https://eepurl.com/tlWDraEfkN" target="_blank" rel="noopener noreferrer">Join the List <span class="arrow">&rarr;</span></a>
         <a class="mail-line" href="https://www.facebook.com/americasdna" target="_blank" rel="noopener noreferrer">Facebook <span class="arrow">&rarr;</span></a>
         <a class="mail-line" href="https://x.com/AmericasDNAbook" target="_blank" rel="noopener noreferrer">X (Twitter) <span class="arrow">&rarr;</span></a>
-        <p style="margin:18px 0 0; font-size:0.88rem; color:rgba(241,234,217,0.55);">Or reach us at <a href="mailto:info@americasdna.us" style="color:rgba(241,234,217,0.7);">info@americasdna.us</a></p>
+        <p style="margin:22px 0 0;">Or reach us at <a href="mailto:info@americasdna.us">info@americasdna.us</a></p>
       </div>
     </div>
   </section>
@@ -510,6 +536,23 @@
     <a href="mailto:info@americasdna.us" style="color:rgba(241,234,217,0.45); font-size:0.78rem; text-decoration:none; letter-spacing:0.04em;">Contact</a>
   </div>
 </footer>
+
+<script>
+  /* Fade the review request in when the reader reaches it. Without this script it simply shows. */
+  (function(){
+    var box=document.getElementById('review-ask');
+    if(!box || !('IntersectionObserver' in window)) return;
+    box.classList.add('waiting');
+    var seen=new IntersectionObserver(function(entries){
+      if(entries.some(function(e){return e.isIntersecting;})){
+        box.classList.remove('waiting');
+        box.classList.add('shown');
+        seen.disconnect();
+      }
+    },{threshold:0.35});
+    seen.observe(box);
+  })();
+</script>
 
 </body>
 </html>
