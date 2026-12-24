@@ -73,3 +73,4 @@ footer{background:var(--navy-deep);color:rgba(241,234,217,.72);padding:28px 0 34
 @media(max-width:860px){.wrap{padding:0 20px}nav.links{gap:0 20px;font-size:.88rem;letter-spacing:.03em}nav.links a{padding:10px 0}.head{padding:36px 0 26px}}
 @media(max-width:640px){.card{grid-template-columns:minmax(0,1fr);gap:18px;padding:28px 0}.find,.find label,.find input,.find select{width:100%}}
 .gap{background:#F6E3BC;border:1px dashed var(--brick);padding:12px 16px;color:var(--brick)}
+.wrap.pub{padding-top:8px}.wrap.flinks{padding-top:14px}
