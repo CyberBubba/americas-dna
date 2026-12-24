@@ -332,6 +332,20 @@
   .mail-line + .mail-line{margin-top:14px;}
   .mail-line .arrow{color:var(--gold-bright);}
 
+  /* ---------- Buy buttons ---------- */
+  .buy-row{display:flex; flex-wrap:wrap; gap:14px;}
+  .buy{
+    display:inline-block;
+    padding:13px 26px;
+    border-radius:999px;
+    background:var(--gold-bright);
+    color:var(--navy-deep);
+    font-weight:600;
+    text-decoration:none;
+  }
+  .buy:hover{background:#F6E3BC;}
+  .buy:focus-visible{outline-color:var(--parchment);}
+
   /* ---------- Review request ---------- */
   .review-ask{
     margin:34px 0 0;
@@ -409,12 +423,12 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <p class="eyebrow">A New History &middot; Coming This Week</p>
+        <p class="eyebrow">A New History &middot; Out Now</p>
         <h1 class="title">America&rsquo;s<br>DNA</h1>
         <p class="subtitle">A Constitutional History<br>and the Records Our Families Kept</p>
         <p class="premise-copy">Every nation inherits a genetic code. America&rsquo;s was written not in a laboratory but in a hall in Philadelphia, strand by strand, clause by clause, argument by argument. This is the story of how a premise became a people.</p>
         <p class="byline">By Barrett Holt <span>&bull;</span> Author &amp; Researcher</p>
-        <div class="status-pill"><span class="dot" aria-hidden="true"></span> Coming This Week to Amazon</div>
+        <a class="status-pill" href="#preorder" style="text-decoration:none;"><span class="dot" aria-hidden="true"></span> Out Now on Amazon</a>
       </div>
       <div class="cover-frame">
         <img src="cover-front.jpg" width="1200" height="1800" alt="Book cover for America&rsquo;s DNA: A Constitutional History and the Records Our Families Kept by Barrett Holt, showing a double helix woven from strips of the Constitution and handwritten family records.">
@@ -437,7 +451,7 @@
     <div class="wrap">
       <div class="section-body" style="grid-column:2; margin-left:0;">
         <p><em>America&rsquo;s DNA</em> traces the ideas that have carried the American premise from the first crossings to the present day: consent, rights, and the ongoing argument over who &ldquo;We the People&rdquo; includes. It is character-driven, evidence-grounded, and written for readers rather than specialists.</p>
-        <p>The book unfolds across four parts, following the premise from its founding-era origins through the long, unfinished work of living up to it. It is finished and coming this week in paperback and Kindle.</p>
+        <p>The book unfolds across four parts, following the premise from its founding-era origins through the long, unfinished work of living up to it. It is out now in paperback and Kindle.</p>
       </div>
     </div>
   </section>
@@ -499,12 +513,12 @@
   <section id="preorder" style="background:var(--navy); color:var(--parchment); border-top:1px solid rgba(231,222,201,0.15);">
     <div class="wrap section-head">
       <p class="section-label" style="color:var(--gold-bright);">Get the Book</p>
-      <h2 style="color:var(--parchment);">Coming this week.</h2>
+      <h2 style="color:var(--parchment);">Out now on Amazon.</h2>
       <div class="notify-cta">
-        <p style="margin:0 0 20px; color:rgba(241,234,217,0.82);"><em>America&rsquo;s DNA</em> will be on Amazon in paperback and Kindle. Join the list below and you&rsquo;ll hear the moment it&rsquo;s available.</p>
-        <!-- PRE-ORDER LIVE: replace the status pill below with retailer links (Amazon, Barnes & Noble, IndieBound, signed copies, etc.) -->
-        <div class="status-pill" style="border-color:rgba(199,164,103,0.6); color:var(--parchment);">
-          <span class="dot" aria-hidden="true"></span> Coming This Week
+        <p style="margin:0 0 20px; color:rgba(241,234,217,0.82);"><em>America&rsquo;s DNA</em> is available on Amazon in paperback and Kindle.</p>
+        <div class="buy-row">
+          <a class="buy" href="https://www.amazon.com/dp/B0HXKRDJCQ" target="_blank" rel="noopener noreferrer">Buy the Paperback</a>
+          <a class="buy" href="https://www.amazon.com/dp/B0HXKKKS5K" target="_blank" rel="noopener noreferrer">Buy the Kindle Book</a>
         </div>
         <p class="review-ask" id="review-ask">Honest reviews help other readers find this book. If you&rsquo;d like to leave one, Amazon is the place, and every review is read and appreciated.</p>
       </div>
@@ -514,9 +528,9 @@
   <section class="notify" id="notify">
     <div class="wrap section-head">
       <p class="section-label">Stay Connected</p>
-      <h2>Be the first to know.</h2>
+      <h2>Stay in touch.</h2>
       <div class="notify-cta">
-        <p style="margin:0 0 16px;">Join the list to hear the moment <em>America&rsquo;s DNA</em> is available, and for news about the book after that.</p>
+        <p style="margin:0 0 16px;">Join the list for news about <em>America&rsquo;s DNA</em> and the books that follow.</p>
         <a class="mail-line" href="https://eepurl.com/tlWDraEfkN" target="_blank" rel="noopener noreferrer">Join the List <span class="arrow">&rarr;</span></a>
         <a class="mail-line" href="https://www.facebook.com/americasdna" target="_blank" rel="noopener noreferrer">Facebook <span class="arrow">&rarr;</span></a>
         <a class="mail-line" href="https://x.com/AmericasDNAbook" target="_blank" rel="noopener noreferrer">X (Twitter) <span class="arrow">&rarr;</span></a>
